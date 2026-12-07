@@ -1,0 +1,2 @@
+PROAR_* filter=lfs diff=lfs merge=lfs -text
+PROCAR_* filter=lfs diff=lfs merge=lfs -text
