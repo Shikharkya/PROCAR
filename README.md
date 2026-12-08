@@ -5,4 +5,4 @@ This repository contains the lare procar fiels from the SOC included runs for di
 ## Systems
 - FeS
 - MnSe2
-
+- YRuO3
